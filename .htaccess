@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(composer\.(json|lock)|init\.sql|seed\.sql|README\.md|library-private.*|\.gitignore)$">
+    Require all denied
+</FilesMatch>
