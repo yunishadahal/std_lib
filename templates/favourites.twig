@@ -1,0 +1,1 @@
+{% extends 'base.twig' %}{% block title %}My favourites | Student Library{% endblock %}{% block content %}<h1>My reading list</h1><div class="books">{% for book in books %}{% include 'book_card.twig' %}{% else %}<p>No saved books yet. <a href="index.php">Explore the catalogue.</a></p>{% endfor %}</div>{% endblock %}
