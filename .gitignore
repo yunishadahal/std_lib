@@ -1,0 +1,4 @@
+/vendor/
+/library-private.php
+*.log
+.env
